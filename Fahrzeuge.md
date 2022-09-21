@@ -1,4 +1,3 @@
-# Einstellungen für Fahrzeuge
 Einstellungen -> Konfiguration -> Fahrzeuge
 
 Die Einstellungen für die Fahrzeuge sind untergliedert in Fahrzeug-spezfifische Einstellungen, Fahrzeug- und Ladeprofile. Im Fahrzeugprofil wird u.a. die Akkugröße und die maximale Anzahl der Phasen vorgegeben. Im Ladeprofil z.B. der Lademodus und die Stromstärke.
