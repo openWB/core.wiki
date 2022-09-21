@@ -1,1 +1,0 @@
-_Das Wiki befindet sich aktuell noch im Aufbau._
