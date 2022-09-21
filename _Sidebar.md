@@ -1,4 +1,4 @@
 # openWB2-Wiki
-* Ladepunkte
+* [Ladepunkte](https://github.com/openWB/core/wiki/Ladepunkte)
 * [Fahrzeuge](https://github.com/openWB/core/wiki/Fahrzeuge)
-* Lastmanagement
+* [Lastmanagement](https://github.com/openWB/core/wiki/Lastmanagement)
