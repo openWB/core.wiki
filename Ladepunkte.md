@@ -1,4 +1,3 @@
-# Einstellungen für Ladepunkte
 _Einstellungen -> Konfiguration -> Ladepunkte_
 
 Die Einstellungen für Ladepunkte unterteilen sich in die spezifischen Einstellungen je Ladepunkt und Ladepunkt-Vorlagen.  
