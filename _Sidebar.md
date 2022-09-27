@@ -4,4 +4,4 @@
 * [Lastmanagement](https://github.com/openWB/core/wiki/Lastmanagement)
 * Szenarien
   * [Ladung nur nach Freischaltung](https://github.com/openWB/core/wiki/Ladung-nur-nach-Freischaltung)
-  * Hybrid-System
+  * [Hybrid-System aus Wechselrichter und Speicher](https://github.com/openWB/core/wiki/Hybrid-System-aus-Wechselrichter-und-Speicher)
