@@ -5,8 +5,8 @@ Wenn die PV-Leistung um die Ladeleistung des Speichers zu niedrig ist, liegt ein
 Das Verrechnen von Hybrid-Systemen erfolgt automatisch und muss nicht im Wechselrichter-Modul implementiert werden. Wenn ein Hybrid-System vorhanden ist und die Speicher-Leistung aus der Wechselrichter-Leistung herausgerechnet werden muss, wird der Speicher in der Hierarchie unter dem Wechselrichter angeordnet. 
 
 Bei einem Hybrid-System wird der Speicher in der Hierarchie hinter dem Wechselrichter angeordnet:   
-<img width="434" alt="hybrid" src="https://user-images.githubusercontent.com/76958050/192499030-a7b7828e-aa59-45c7-99e8-b34c3966037e.png">
+<img width="434" alt="hybrid" src="./docs/hybrid.png">
 
 
 Im Vergleich dazu die Standard-Konfiguration:   
-<img width="434" alt="standard" src="https://user-images.githubusercontent.com/76958050/192499068-140ca450-0d6f-426a-ba0c-84b156a25cb3.png">
+<img width="434" alt="standard" src="./docs/standard.png">
