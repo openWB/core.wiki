@@ -6,11 +6,12 @@ Zunächst einen neuen Ordner erstellen/auswählen, in den die Sicherungen hochge
 
 ![NextCloud Ordner freigeben](NextCloud.png)
 
-Diesen link in die Cloud-URL eintragen und Benutzername sowie Passwort freilassen (speichern drücken nicht vergessen)!
+Diesen Link in das Feld Cloud-URL in der openWB unter System -> Datenverwaltung -> Automatische Sicherung in einen Cloud-Dienst eintragen und Benutzername sowie Passwort freilassen (speichern drücken nicht vergessen)!
 
 Alternativ:
-Falls es Probleme gibt kann der link auch folgendermaßen eingetragen werden:
-Lautet der Freigabelink z.B.: https://kim.nl.tab.digital/s/tUbHHrEdGltSRgx, dann kann der link auch folgendermaßen in den Reiter System -> Datenverwaltung -> Automatische Sicherung in einen Cloud-Dienst eingetragen werden:
+Falls es Probleme gibt kann der Link auch folgendermaßen eingetragen werden:
+Freigabelink z.B.: https://kim.nl.tab.digital/s/tUbHHrEdGltSRgx
+
 Wahl: BackupCloud: NextCloud
 Unterpunkt: Einstellungen für Backup-Cloud Modul "NextCloud"
 Cloud-URL: https://mydomain.de z.B.: https://kim.nl.tab.digital OHNE /s/ oder /
@@ -19,4 +20,4 @@ Passwort: kann leergelassen oder irgendetwas eingetragen werden, spielt keine Ro
 
 Beide Varianten wurden getestet und funktionieren.
 
-Stand 08. April 2024
+Stand 10. April 2024
