@@ -5,7 +5,6 @@
 * [Ladepunkte](https://github.com/openWB/core/wiki/Ladepunkte)
 * [Fahrzeuge](https://github.com/openWB/core/wiki/Fahrzeuge)
   * [Manueller SoC](https://github.com/openWB/core/wiki/Manueller-SoC)
-  * [SoC BMW & Mini](https://github.com/openWB/core/wiki/SoC-BMW-Mini)
   * [SoC Cupra](https://github.com/openWB/core/wiki/SoC-Cupra)
   * [SoC OVMS](https://github.com/openWB/core/wiki/SoC-OVMS)
   * [SoC Skoda](https://github.com/openWB/core/wiki/SoC-Skoda)
